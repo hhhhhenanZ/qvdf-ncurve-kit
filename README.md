@@ -199,8 +199,6 @@ Method:
 > queue model to volume-delay function with inflow demand-to-capacity ratio. *Multimodal Transportation*, 1(2), 100017.
 > https://doi.org/10.1016/j.multra.2022.100017
 
-This code: Zhu, H. (2026). qvdf-ncurve-kit: QVDF and N-curve checks on PeMS I-405 (see [`CITATION.cff`](CITATION.cff)).
-
 ## License
 
 Code: [MIT License](LICENSE), Copyright (c) 2026 Henan Zhu. The data are not part of this repository; they are
