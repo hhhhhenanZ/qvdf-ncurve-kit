@@ -1,0 +1,6 @@
+check,value
+"max |V - V of f2_1| (veh), 07-21",0.0
+"max |PLF1_roll60 - PLF1 column of f2_1|, 07-21",1.1102230246251565e-16
+max |PLF_Q x H x QDF - 1|,2.220446049250313e-16
+"station-days x periods with PLF1 outside [1/H, 1]",0.0
+station-days x periods with PLF1_roll60 > PLF1,0.0

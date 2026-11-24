@@ -1,0 +1,35 @@
+# qvdf-ncurve-kit settings. Every script reads this file (default: config.yaml at the repository root;
+# another file: --config <file>). Relative paths are relative to the folder of this file.
+
+# Data root: the folder with raw_fast/ and corridors/ (layout: docs/INPUTS.md). The data are not part of
+# the repository. Either put them under data/pems (ignored by git) or point data_root to them, or pass
+# --data <folder> to run_all.py (overrides this value).
+data_root: data/pems
+
+# Where results go: <results_dir>/tables (csv), <results_dir>/figures (png),
+# <results_dir>/work (15-min parquet, not tracked) and <results_dir>/logs (console output, not tracked).
+results_dir: results
+
+# PeMS district folder name and the corridors (directional freeway panels) to run.
+district: D7
+corridors: [D7_I405_N, D7_I405_S]
+
+# Analysis period (local clock hours): 07:00-21:00, as in the 2022 QVDF paper. H = end_h - start_h.
+period: {start_h: 7, end_h: 21}
+
+# Cut-off speed v_co = v_co_ratio x free_speed_kmh (fd_parameters.csv).
+v_co_ratio: 0.70
+
+# PM episode: the lowest speed is searched from this hour to period end; a day is kept when the
+# episode is complete and its duration P lies in episode_P_range_h.
+pm_search_start_h: 12.0
+episode_P_range_h: [1.0, 6.0]
+
+# Observed-data rules: a day needs all 15-min bins of the period and at least this share of non-imputed
+# 5-min rows; a station is run when its share of non-imputed rows (weekdays, period, all days) is at least
+# station_observed_share_min. The main station of a corridor is the one with the most kept days.
+day_observed_share_min: 0.9
+station_observed_share_min: 0.5
+
+# Periods for the PLF1 table (step 2b); the first one is the main period.
+plf1_periods: [[7, 21], [14, 20], [16, 18]]

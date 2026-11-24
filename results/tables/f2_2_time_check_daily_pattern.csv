@@ -1,0 +1,5 @@
+window,weekdays,lowest_flow_hour,am_lowest_speed_hour,pm_lowest_speed_hour,speed_00_01,speed_17
+2025-10-20..31 (PDT),10,2,8,17,109.4,73.2
+2025-11-03..14 (PST),10,2,8,17,109.1,72.3
+2026-02-23..03-06 (PST),10,2,8,17,109.3,73.5
+2026-03-09..20 (PDT),10,2,8,17,109.4,74.6

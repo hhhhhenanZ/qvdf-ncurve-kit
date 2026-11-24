@@ -1,0 +1,5 @@
+test,date,rows_per_station,first_ts,last_ts,hour_02_present,duplicate_station_ts
+DST day,2025-11-02,288,2025-11-02T00:00:00Z,2025-11-02T23:55:00Z,True,0
+DST day,2026-03-08,276,2026-03-08T00:00:00Z,2026-03-08T23:55:00Z,False,0
+normal day,2025-11-05,288,2025-11-05T00:00:00Z,2025-11-05T23:55:00Z,True,0
+normal day,2026-03-11,288,2026-03-11T00:00:00Z,2026-03-11T23:55:00Z,True,0

@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# Data (TrafficFlowBench public data package, not redistributed; see docs/INPUTS.md)
+data/
+
+# Generated intermediates and console logs (rebuilt by run_all.py)
+results/work/
+results/logs/
+*.parquet
+
+# Local notes, not part of the repository
+PUSH_GUIDE.md

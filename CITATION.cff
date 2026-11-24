@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it and the method paper below."
+title: "qvdf-ncurve-kit: QVDF and N-curve checks on PeMS I-405"
+authors:
+  - family-names: Zhu
+    given-names: Henan
+version: "1.0.0"
+date-released: "2026-11-24"
+license: MIT
+keywords: [QVDF, volume-delay function, N-curve, cumulative curves, PeMS, fundamental diagram, queue demand factor]
+references:
+  - type: article
+    title: "A meso-to-macro cross-resolution performance approach for connecting polynomial arrival queue model to volume-delay function with inflow demand-to-capacity ratio"
+    authors:
+      - family-names: Zhou
+        given-names: X. S.
+      - name: "et al."
+    journal: "Multimodal Transportation"
+    volume: 1
+    issue: 2
+    start: 100017
+    year: 2022
+    doi: 10.1016/j.multra.2022.100017
